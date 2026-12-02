@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "HTTP istegine karsilik sunucunun verdigi yanitin basarili, hatali veya yonlendirilmis oldugunu belirten uc basamakli sayisal koddur.",
+    "ornek": "bozok.edu.tr gibi bir siteye girdigimizde istegimizin dogru sekilde ulasip bize geri donus yapilirsa 200, /bulunamayan gibi bir sayfaya girmeye calistiginda 404 kodu dondurur."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP Yontemi",
+    "ingilizce": "HTTP Method",
+    "hafta": 3,
+    "tanim": "Istemcinin sunucuya hangi islemi yapmak istedigini belirten istekte kullanilan komuttur.",
+    "ornek": "Boysis giris sayfasinda tarayici sunucudan sayfayi GET ile ister. Kullanici adi ve sifre yazilip GIRIS YAP kismina basilinca bu bilgiler POST ile sunucuya gonderilir."
+  },
+  {
+    "id": 3,
+    "terim": "Sunucu",
+    "ingilizce": "Server",
+    "hafta": 3,
+    "tanim": "Istemciden gelen istekleri isleyen ve gerekli yaniti gonderen bilgisayar ve sistemdir.",
+    "ornek": "bozok.edu.tr adresine girdigimde istegim 194.27.210.19 adresindeki sunucuya gidiyor, Microsoft IIS calistiran bu sunucu sayfanin HTML dosyasini geri gonderir."
+  },
+  {
+    "id": 4,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Proje gelistirme surecinde yapilan degisikliklerin kaydedilerek gecmise eklenmesidir.",
+    "ornek": "Bu odevi hazirlarken ilk basta README dosyasini bir kac gun sonra kavramlar.json dosyasini ayri ayri commitler halinde kaydediyorum. Bu sekilde hangi gun neyi ekledigimi ogrenebiliyorum."
+  },
+  {
+    "id": 5,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Proje gelistirmede ana projeyi etkilemeden yeni ozellikler gelistirmek, test etmek veya degisiklik yapmak icin olusturulan farkli calisma alanlaridir.",
+    "ornek": "Sozluk sitesine farkli dillerde yeni kitapciklar eklemek icin o dilde bir dal acarak orda gelistirmeye devam edip en sonunda mainle birlestirebiliriz."
+  },
+  {
+    "id": 6,
+    "terim": "Semantik Etiket",
+    "ingilizce": "Semantic Element",
+    "hafta": 5,
+    "tanim": "HTML'de bir icerigin ne anlama geldigini ve gorevi belirten etiketlerdir.",
+    "ornek": "MDN Sayfasindaki icerik main, menu nav, alt kisim footer etiketiyle yazilmistir. Bu sayede hem tarayici hem de ekran okuyucu hangi bolumun ne oldugunu rahatca anlayabilir."
+  },
+  {
+    "id": 7,
+    "terim": "Kutu Modeli",
+    "ingilizce": "Box Model",
+    "hafta": 5,
+    "tanim": "HTML elemanlarinin icerik, ic bosluk, kenarlik ve dis bosluktan olusan yapidir.",
+    "ornek": "Bir hediyeyi kutuya koymak ornek verilebilir: hediye icerik, etraftaki malzemeler ic bosluk, kutunun kenarliklari ve kutu arasindaki bosluk."
+  },
+  {
+    "id": 8,
+    "terim": "Duyarli Tasarim",
+    "ingilizce": "Responsive Design",
+    "hafta": 5,
+    "tanim": "Web sitesinin butun teknolojik aletler icin farkli ekran boyutlarina otomatik uyum saglamasi durumudur.",
+    "ornek": "MDN sitesini bilgisayarda actigimizda ust menu yan yana gorunur, telefonda ise menu tek bir butonda toplanir."
+  },
+  {
+    "id": 9,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "HTML sayfasinin JS tarafindan erisilip degistirilebilen agac seklindeki nesne yapisidir.",
+    "ornek": "F12 ile Elements sekmesini actigimda gordugum ic ice gecmis html, head, body yapisi sayfanin DOM agacidir."
+  },
+  {
+    "id": 10,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanicinin tiklama, klavyeye basma gibi hareketlerini algilayan yapidir.",
+    "ornek": "MDN sayfasindaki Theme butonuna tiklandiginda sayfanin tema degistirmesi."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verilerin farkli sistemler arasinda kolayca saklanmasi ve aktarilmasini saglayan veri formatidir.",
+    "ornek": "MDN sayfasi acilirken gelen whoami istegi bilgileri JSON formatinda dondurur. icinde country: Turkey gibi ciftler bulunur."
+  },
+  {
+    "id": 12,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "JS'te gelecekte tamamlanacak veya basarisiz olacak asenkron islemlerin sonucunu temsil eden yapidir.",
+    "ornek": "Internetten siparis verilince gelen kargo takip numarasi gibidir. Paket kargodadir teslim edilip edilmeyecegine gore sonuc degisince haberi gelir."
+  },
+  {
+    "id": 13,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "Farkli yazilim ve sistemlerin birbiri ile iletisim kurmasini saglayan arayuzdur.",
+    "ornek": "Restorandaki garson gibidir: Musteri mutfaga girmeden siparisini garsona verir, garson mutfaktan yemegi getirir. API bu gorevi gerceklestirir."
+  },
+  {
+    "id": 14,
+    "terim": "Kutuphane",
+    "ingilizce": "Library",
+    "hafta": 9,
+    "tanim": "Proje gelistirirken islemleri kolayca yapabilmek icin onceden hazirlanmis kodlarin bir araya geldigi yapidir.",
+    "ornek": "bozok.edu.tr sitesinde kullanilan jQuery ve Bootstrap birer kutuphanedir. Gelistiren kisi ihtiyac duydugunda istedigi sekilde fonksiyonlari cagirarak kullanabilir."
+  },
+  {
+    "id": 15,
+    "terim": "Framework",
+    "ingilizce": "Framework",
+    "hafta": 9,
+    "tanim": "Proje gelistirme asamasinda uygulamalarin nasil olusturulacagini belirleyen hazir yapi ve kurallar sunan ortamdir.",
+    "ornek": "React, Vue ve Angular birer framework'tur. Uygulamanin nasil kurulacagini onlar belirler, gelistirici kodunu framework'un istedigi yapiya gore yazar."
+  }
+]
