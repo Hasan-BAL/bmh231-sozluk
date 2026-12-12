@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü – Hasan BAL</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+  <header>
+    <h1>BMH231 Kavram Sözlüğü</h1>
+    <p>Web Programlama dersinde gördüğümüz kavramları kendi cümlelerim ile açıkladığım kavram sözlüğü.</p>
+    <p class="yazar">Hazırlayan: Hasan BAL</p>
+  </header>
+
+  <div class="sayfa">
+  <div class="arac-cubugu">
+    <label for="arama">Kavram ara:</label>
+    <input type="search" id="arama" name="arama" placeholder="ör. DOM">
+
+    <p class="panel-baslik">Haftalar</p>
+    <div class="hafta-dugmeleri">
+      <input type="radio" name="hafta" id="h-tumu" class="gizli" checked>
+      <label for="h-tumu">Tümü</label>
+      <input type="radio" name="hafta" id="h3" class="gizli">
+      <label for="h3">Hafta 3</label>
+      <input type="radio" name="hafta" id="h4" class="gizli">
+      <label for="h4">Hafta 4</label>
+      <input type="radio" name="hafta" id="h5" class="gizli">
+      <label for="h5">Hafta 5</label>
+      <input type="radio" name="hafta" id="h6" class="gizli">
+      <label for="h6">Hafta 6</label>
+      <input type="radio" name="hafta" id="h7" class="gizli">
+      <label for="h7">Hafta 7</label>
+      <input type="radio" name="hafta" id="h9" class="gizli">
+      <label for="h9">Hafta 9</label>
+      <input type="radio" name="hafta" id="h10" class="gizli">
+      <label for="h10">Hafta 10</label>
+      <input type="radio" name="hafta" id="h11" class="gizli">
+      <label for="h11">Hafta 11</label>
+    </div>
+  </div>
+
+  <main>
+    <article class="kart hafta-3">
+      <h2>HTTP Durum Kodu <span class="ingilizce">HTTP Status Code</span></h2>
+      <p class="etiket">Hafta 3</p>
+      <button type="button" class="detay-dugme" popovertarget="k1">Detay için tıklayınız</button>
+      <div id="k1" class="pencere" popover>
+        <h3>HTTP Durum Kodu <span class="ingilizce">HTTP Status Code</span></h3>
+        <p class="etiket">Hafta 3</p>
+        <p>HTTP isteğine karşılık sunucunun verdiği yanıtın başarılı, hatalı veya yönlendirilmiş olduğunu belirten üç basamaklı sayısal koddur.</p>
+        <p class="ornek"><strong>Örnek:</strong> bozok.edu.tr gibi bir siteye girdiğimizde isteğimizin doğru şekilde ulaşıp bize geri dönüş yapılırsa 200, /bulunamayan gibi bir sayfaya girmeye çalıştığında 404 kodu döndürür.</p>
+        <button type="button" class="kapat" popovertarget="k1" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-3">
+      <h2>HTTP Yöntemi <span class="ingilizce">HTTP Method</span></h2>
+      <p class="etiket">Hafta 3</p>
+      <button type="button" class="detay-dugme" popovertarget="k2">Detay için tıklayınız</button>
+      <div id="k2" class="pencere" popover>
+        <h3>HTTP Yöntemi <span class="ingilizce">HTTP Method</span></h3>
+        <p class="etiket">Hafta 3</p>
+        <p>İstemcinin sunucuya hangi işlemi yapmak istediğini belirten istekte kullanılan komuttur.</p>
+        <p class="ornek"><strong>Örnek:</strong> Boysis giriş sayfasında tarayıcı sunucudan sayfayı GET ile ister. Kullanıcı adı ve şifre yazılıp GİRİŞ YAP kısmına basılınca bu bilgiler POST ile sunucuya gönderilir.</p>
+        <button type="button" class="kapat" popovertarget="k2" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-3">
+      <h2>Sunucu <span class="ingilizce">Server</span></h2>
+      <p class="etiket">Hafta 3</p>
+      <button type="button" class="detay-dugme" popovertarget="k3">Detay için tıklayınız</button>
+      <div id="k3" class="pencere" popover>
+        <h3>Sunucu <span class="ingilizce">Server</span></h3>
+        <p class="etiket">Hafta 3</p>
+        <p>İstemciden gelen istekleri işleyen ve gerekli yanıtı gönderen bilgisayar ve sistemdir.</p>
+        <p class="ornek"><strong>Örnek:</strong> bozok.edu.tr adresine girdiğimde isteğim 194.27.210.19 adresindeki sunucuya gidiyor, Microsoft IIS çalıştıran bu sunucu sayfanın HTML dosyasını geri gönderir.</p>
+        <button type="button" class="kapat" popovertarget="k3" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-4">
+      <h2>Commit <span class="ingilizce">Commit</span></h2>
+      <p class="etiket">Hafta 4</p>
+      <button type="button" class="detay-dugme" popovertarget="k4">Detay için tıklayınız</button>
+      <div id="k4" class="pencere" popover>
+        <h3>Commit <span class="ingilizce">Commit</span></h3>
+        <p class="etiket">Hafta 4</p>
+        <p>Proje geliştirme sürecinde yapılan değişikliklerin kaydedilerek geçmişe eklenmesidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bu ödevi hazırlarken ilk başta README dosyasını, birkaç gün sonra kavramlar.json dosyasını ayrı ayrı commitler halinde kaydediyorum. Bu şekilde hangi gün neyi eklediğimi öğrenebiliyorum.</p>
+        <button type="button" class="kapat" popovertarget="k4" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-4">
+      <h2>Dal <span class="ingilizce">Branch</span></h2>
+      <p class="etiket">Hafta 4</p>
+      <button type="button" class="detay-dugme" popovertarget="k5">Detay için tıklayınız</button>
+      <div id="k5" class="pencere" popover>
+        <h3>Dal <span class="ingilizce">Branch</span></h3>
+        <p class="etiket">Hafta 4</p>
+        <p>Proje geliştirmede ana projeyi etkilemeden yeni özellikler geliştirmek, test etmek veya değişiklik yapmak için oluşturulan farklı çalışma alanlarıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Sözlük sitesine farklı dillerde yeni kitapçıklar eklemek için o dilde bir dal açarak orda geliştirmeye devam edip en sonunda main'le birleştirebiliriz.</p>
+        <button type="button" class="kapat" popovertarget="k5" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-5">
+      <h2>Semantik Etiket <span class="ingilizce">Semantic Element</span></h2>
+      <p class="etiket">Hafta 5</p>
+      <button type="button" class="detay-dugme" popovertarget="k6">Detay için tıklayınız</button>
+      <div id="k6" class="pencere" popover>
+        <h3>Semantik Etiket <span class="ingilizce">Semantic Element</span></h3>
+        <p class="etiket">Hafta 5</p>
+        <p>HTML'de bir içeriğin ne anlama geldiğini ve görevini belirten etiketlerdir.</p>
+        <p class="ornek"><strong>Örnek:</strong> MDN sayfasındaki içerik main, menü nav, alt kısım footer etiketiyle yazılmıştır. Bu sayede hem tarayıcı hem de ekran okuyucu hangi bölümün ne olduğunu rahatça anlayabilir.</p>
+        <button type="button" class="kapat" popovertarget="k6" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-5">
+      <h2>Kutu Modeli <span class="ingilizce">Box Model</span></h2>
+      <p class="etiket">Hafta 5</p>
+      <button type="button" class="detay-dugme" popovertarget="k7">Detay için tıklayınız</button>
+      <div id="k7" class="pencere" popover>
+        <h3>Kutu Modeli <span class="ingilizce">Box Model</span></h3>
+        <p class="etiket">Hafta 5</p>
+        <p>HTML elemanlarının içerik, iç boşluk, kenarlık ve dış boşluktan oluşan yapıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir hediyeyi kutuya koymak örnek verilebilir: hediye içerik, etraftaki malzemeler iç boşluk, kutunun kenarlıkları ve kutu arasındaki boşluk.</p>
+        <button type="button" class="kapat" popovertarget="k7" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-5">
+      <h2>Duyarlı Tasarım <span class="ingilizce">Responsive Design</span></h2>
+      <p class="etiket">Hafta 5</p>
+      <button type="button" class="detay-dugme" popovertarget="k8">Detay için tıklayınız</button>
+      <div id="k8" class="pencere" popover>
+        <h3>Duyarlı Tasarım <span class="ingilizce">Responsive Design</span></h3>
+        <p class="etiket">Hafta 5</p>
+        <p>Web sitesinin bütün teknolojik aletler için farklı ekran boyutlarına otomatik uyum sağlaması durumudur.</p>
+        <p class="ornek"><strong>Örnek:</strong> MDN sitesini bilgisayarda açtığımızda üst menü yan yana görünür, telefonda ise menü tek bir butonda toplanır.</p>
+        <button type="button" class="kapat" popovertarget="k8" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-6">
+      <h2>DOM <span class="ingilizce">Document Object Model</span></h2>
+      <p class="etiket">Hafta 6</p>
+      <button type="button" class="detay-dugme" popovertarget="k9">Detay için tıklayınız</button>
+      <div id="k9" class="pencere" popover>
+        <h3>DOM <span class="ingilizce">Document Object Model</span></h3>
+        <p class="etiket">Hafta 6</p>
+        <p>HTML sayfasının JS tarafından erişilip değiştirilebilen ağaç şeklindeki nesne yapısıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> F12 ile Elements sekmesini açtığımda gördüğüm iç içe geçmiş html, head, body yapısı sayfanın DOM ağacıdır.</p>
+        <button type="button" class="kapat" popovertarget="k9" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-6">
+      <h2>Olay Dinleyici <span class="ingilizce">Event Listener</span></h2>
+      <p class="etiket">Hafta 6</p>
+      <button type="button" class="detay-dugme" popovertarget="k10">Detay için tıklayınız</button>
+      <div id="k10" class="pencere" popover>
+        <h3>Olay Dinleyici <span class="ingilizce">Event Listener</span></h3>
+        <p class="etiket">Hafta 6</p>
+        <p>Kullanıcının tıklama, klavyeye basma gibi hareketlerini algılayan yapıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> MDN sayfasındaki Theme butonuna tıklandığında sayfanın tema değiştirmesi.</p>
+        <button type="button" class="kapat" popovertarget="k10" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-7">
+      <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
+      <p class="etiket">Hafta 7</p>
+      <button type="button" class="detay-dugme" popovertarget="k11">Detay için tıklayınız</button>
+      <div id="k11" class="pencere" popover>
+        <h3>JSON <span class="ingilizce">JavaScript Object Notation</span></h3>
+        <p class="etiket">Hafta 7</p>
+        <p>Verilerin farklı sistemler arasında kolayca saklanması ve aktarılmasını sağlayan veri formatıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> MDN sayfası açılırken gelen whoami isteği bilgileri JSON formatında döndürür. İçinde country: Turkey gibi çiftler bulunur.</p>
+        <button type="button" class="kapat" popovertarget="k11" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-7">
+      <h2>Promise <span class="ingilizce">Promise</span></h2>
+      <p class="etiket">Hafta 7</p>
+      <button type="button" class="detay-dugme" popovertarget="k12">Detay için tıklayınız</button>
+      <div id="k12" class="pencere" popover>
+        <h3>Promise <span class="ingilizce">Promise</span></h3>
+        <p class="etiket">Hafta 7</p>
+        <p>JS'te gelecekte tamamlanacak veya başarısız olacak asenkron işlemlerin sonucunu temsil eden yapıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> İnternetten sipariş verilince gelen kargo takip numarası gibidir. Paket kargodadır, teslim edilip edilmeyeceğine göre sonuç değişince haberi gelir.</p>
+        <button type="button" class="kapat" popovertarget="k12" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-7">
+      <h2>API <span class="ingilizce">Application Programming Interface</span></h2>
+      <p class="etiket">Hafta 7</p>
+      <button type="button" class="detay-dugme" popovertarget="k13">Detay için tıklayınız</button>
+      <div id="k13" class="pencere" popover>
+        <h3>API <span class="ingilizce">Application Programming Interface</span></h3>
+        <p class="etiket">Hafta 7</p>
+        <p>Farklı yazılım ve sistemlerin birbiri ile iletişim kurmasını sağlayan arayüzdür.</p>
+        <p class="ornek"><strong>Örnek:</strong> Restorandaki garson gibidir: Müşteri mutfağa girmeden siparişini garsona verir, garson mutfaktan yemeği getirir. API bu görevi gerçekleştirir.</p>
+        <button type="button" class="kapat" popovertarget="k13" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-9">
+      <h2>Kütüphane <span class="ingilizce">Library</span></h2>
+      <p class="etiket">Hafta 9</p>
+      <button type="button" class="detay-dugme" popovertarget="k14">Detay için tıklayınız</button>
+      <div id="k14" class="pencere" popover>
+        <h3>Kütüphane <span class="ingilizce">Library</span></h3>
+        <p class="etiket">Hafta 9</p>
+        <p>Proje geliştirirken işlemleri kolayca yapabilmek için önceden hazırlanmış kodların bir araya geldiği yapıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> bozok.edu.tr sitesinde kullanılan jQuery ve Bootstrap birer kütüphanedir. Geliştiren kişi ihtiyaç duyduğunda istediği şekilde fonksiyonları çağırarak kullanabilir.</p>
+        <button type="button" class="kapat" popovertarget="k14" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <article class="kart hafta-9">
+      <h2>Framework <span class="ingilizce">Framework</span></h2>
+      <p class="etiket">Hafta 9</p>
+      <button type="button" class="detay-dugme" popovertarget="k15">Detay için tıklayınız</button>
+      <div id="k15" class="pencere" popover>
+        <h3>Framework <span class="ingilizce">Framework</span></h3>
+        <p class="etiket">Hafta 9</p>
+        <p>Proje geliştirme aşamasında uygulamaların nasıl oluşturulacağını belirleyen hazır yapı ve kurallar sunan ortamdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> React, Vue ve Angular birer framework'tür. Uygulamanın nasıl kurulacağını onlar belirler, geliştirici kodunu framework'ün istediği yapıya göre yazar.</p>
+        <button type="button" class="kapat" popovertarget="k15" popovertargetaction="hide">Kapat</button>
+      </div>
+    </article>
+
+    <p class="bos">Bu haftaya ait kavram henüz eklenmedi.</p>
+  </main>
+  </div>
+
+  <footer>
+    <p>Hasan BAL · BMH231 Web Programlama · Öğrenci No: 16008125017 · 2026</p>
+  </footer>
+
+</body>
+</html>
