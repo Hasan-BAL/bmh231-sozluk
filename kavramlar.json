@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "Proje gelistirme asamasinda uygulamalarin nasil olusturulacagini belirleyen hazir yapi ve kurallar sunan ortamdir.",
     "ornek": "React, Vue ve Angular birer framework'tur. Uygulamanin nasil kurulacagini onlar belirler, gelistirici kodunu framework'un istedigi yapiya gore yazar."
+  },
+  {
+    "id": 16,
+    "terim": "CSR (İstemci Tarafında Render)",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Web sayfasındaki içeriğin sunucunun yerine kullanıcının tarayıcısında JS aracılığı ile oluşturulmasıdır.",
+    "ornek": "Web sitesine girildiğinde sayfanın JS çalıştıktan sonra gelmesi."
+  },
+  {
+    "id": 17,
+    "terim": "SSR (Sunucu Tarafında Render)",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Web sayfasının içeriğinin sunucuda oluşturularak HTML şeklinde tarayıcıya aktarılması yöntemidir.",
+    "ornek": "Web sitesine girildiğinde sayfanın direkt olarak gelmesidir."
+  },
+  {
+    "id": 18,
+    "terim": "SSG (Statik Site Üretimi)",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Web sayfasının önceden oluşturulup hazır halde HTML dosyası olarak saklanması ve sunulmasıdır.",
+    "ornek": "Web sitesindeki yazıların ve içeriklerin HTML dosyasına dönüştürülüp kişilere hızlıca gösterilmesidir."
+  },
+  {
+    "id": 19,
+    "terim": "Hydration (Canlandırma)",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "HTML sayfasına JS eklenerek sayfayı etkileşimli yapmaktır.",
+    "ornek": "Sayfaya girildiğinde görünen butonun JS dosyaları yüklendikten sonra tıklanabilir olması."
+  },
+  {
+    "id": 20,
+    "terim": "Meta-framework",
+    "ingilizce": "Meta-framework",
+    "hafta": 10,
+    "tanim": "Bir framework üzerine kurularak SSR, SSG, yönlendirme gibi özellikler sunan kapsamlı geliştirme yapısıdır.",
+    "ornek": "Next.js, React üzerine kurulu bir meta-framework'tür."
+  },
+  {
+    "id": 21,
+    "terim": "Backend (Arka Uç)",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Bir uygulamanın sunucu tarafında çalışan; veritabanı, kullanıcı işlemleri ve iş mantığını yöneten bölümüdür.",
+    "ornek": "Alışveriş sitesinde ürün stoklarının kontrol edilmesi."
+  },
+  {
+    "id": 22,
+    "terim": "Yönlendirme",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Ziyaretçinin web sitesinde ziyaret ettiği URL'ye göre ilgili sayfanın gösterilmesini sağlamaktır.",
+    "ornek": "Kendi kişisel web sitemde /hakkimda adresine gidildiğinde hakkımdaki bilgilerin olduğu sayfa bölümünün açılması."
+  },
+  {
+    "id": 23,
+    "terim": "Ara Katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İsteklerin sunucuya ulaşmadan kontrol edilmesi, işlenmesi gibi durumları sağlayan katmandır.",
+    "ornek": "Kullanıcının giriş yapıp yapmadığını kontrol ederek erişimi engelleyen yazılım."
+  },
+  {
+    "id": 24,
+    "terim": "ORM (Nesne–İlişki Eşleme)",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Koddaki nesneler ile veritabanı tablolarını bağlayarak veri işlerini kolaylaştıran yapıdır.",
+    "ornek": "SQL yazmadan JS kullanarak veritabanına eklemeler ve çıkarmalar yapmak."
+  },
+  {
+    "id": 25,
+    "terim": "MVC",
+    "ingilizce": "Model-View-Controller",
+    "hafta": 11,
+    "tanim": "Yazılımı veri, kullanıcı arayüzü ve işlemleri yöneten olmak üzere üçe ayıran yapıdır.",
+    "ornek": "Alışveriş sitelerinde ürün bilgilerinin veri (Model), ürünlerin ekranda görünmesinin arayüz (View), kullanıcı işlemlerinin ise yönetici (Controller) tarafından düzenlenip yönetilmesi."
   }
 ]
