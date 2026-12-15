@@ -260,18 +260,6 @@ body:has(#h11:checked) .kart:not(.hafta-11) {
   display: none;
 }
 
-/* Kartı olmayan hafta seçilince mesaj göster */
-.bos {
-  display: none;
-  margin: 0;
-  color: #555;
-}
-
-body:has(#h10:checked) .bos,
-body:has(#h11:checked) .bos {
-  display: block;
-}
-
 /* Alt bölüm */
 footer {
   text-align: center;
